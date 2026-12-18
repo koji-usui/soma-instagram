@@ -1,2 +1,6 @@
 # soma-instagram
-Instagram posts for SUSHI SOMA and Soma Suisan stores (images and captions only)
+
+SUSHI SOMA（LA）と相馬水産の各店の Instagram 投稿を置く場所です。
+
+- 置くのは投稿用の画像と投稿文だけです。パスワードやトークンは置きません。
+- 投稿は、担当者がメールで「OK」と返信したものだけが、決めた時刻に公開されます。
