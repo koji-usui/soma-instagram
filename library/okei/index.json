@@ -1,6 +1,6 @@
 [
   {
-    "file": null,
+    "file": "library/okei/ig_20260327_18028201211799123_0.jpg",
     "source": "instagram",
     "media_id": "18028201211799123",
     "part": 0,
@@ -16,10 +16,14 @@
     "comments": 1,
     "reach": 9676,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20260213_17949290886095753_0.jpg",
     "source": "instagram",
     "media_id": "17949290886095753",
     "part": 0,
@@ -35,10 +39,14 @@
     "comments": 0,
     "reach": 1438,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20251018_18070420445249199_0.jpg",
     "source": "instagram",
     "media_id": "18070420445249199",
     "part": 0,
@@ -54,10 +62,14 @@
     "comments": 1,
     "reach": 2847,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20251007_17975390678775772_0.jpg",
     "source": "instagram",
     "media_id": "17975390678775772",
     "part": 0,
@@ -73,10 +85,14 @@
     "comments": 0,
     "reach": 1402,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250927_18057521816168759_0.jpg",
     "source": "instagram",
     "media_id": "18057521816168759",
     "part": 0,
@@ -92,10 +108,14 @@
     "comments": 2,
     "reach": 1008,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1122,
+      1402
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250927_18057521816168759_1.jpg",
     "source": "instagram",
     "media_id": "18057521816168759",
     "part": 1,
@@ -111,10 +131,14 @@
     "comments": 2,
     "reach": 1008,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      900
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250924_18140916898428764_0.jpg",
     "source": "instagram",
     "media_id": "18140916898428764",
     "part": 0,
@@ -130,10 +154,14 @@
     "comments": 0,
     "reach": 1187,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250918_18144209167416885_0.jpg",
     "source": "instagram",
     "media_id": "18144209167416885",
     "part": 0,
@@ -149,10 +177,14 @@
     "comments": 0,
     "reach": 972,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      660,
+      370
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250918_18527345848035896_0.jpg",
     "source": "instagram",
     "media_id": "18527345848035896",
     "part": 0,
@@ -168,10 +200,14 @@
     "comments": 0,
     "reach": 990,
     "saved": 5,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      370,
+      370
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250918_18527345848035896_1.jpg",
     "source": "instagram",
     "media_id": "18527345848035896",
     "part": 1,
@@ -187,10 +223,14 @@
     "comments": 0,
     "reach": 990,
     "saved": 5,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      370,
+      370
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250918_18527345848035896_2.jpg",
     "source": "instagram",
     "media_id": "18527345848035896",
     "part": 2,
@@ -206,10 +246,14 @@
     "comments": 0,
     "reach": 990,
     "saved": 5,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      370,
+      370
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250918_18527345848035896_3.jpg",
     "source": "instagram",
     "media_id": "18527345848035896",
     "part": 3,
@@ -225,10 +269,14 @@
     "comments": 0,
     "reach": 990,
     "saved": 5,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      370,
+      370
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250913_18110176687548931_0.jpg",
     "source": "instagram",
     "media_id": "18110176687548931",
     "part": 0,
@@ -244,10 +292,14 @@
     "comments": 0,
     "reach": 983,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      660,
+      825
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250913_18110176687548931_1.jpg",
     "source": "instagram",
     "media_id": "18110176687548931",
     "part": 1,
@@ -263,10 +315,14 @@
     "comments": 0,
     "reach": 983,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      660,
+      825
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250913_18110176687548931_2.jpg",
     "source": "instagram",
     "media_id": "18110176687548931",
     "part": 2,
@@ -282,10 +338,14 @@
     "comments": 0,
     "reach": 983,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      576,
+      720
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250913_17944757442045182_0.jpg",
     "source": "instagram",
     "media_id": "17944757442045182",
     "part": 0,
@@ -301,10 +361,14 @@
     "comments": 0,
     "reach": 892,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      660,
+      825
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250913_17944757442045182_1.jpg",
     "source": "instagram",
     "media_id": "17944757442045182",
     "part": 1,
@@ -320,10 +384,14 @@
     "comments": 0,
     "reach": 892,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      660,
+      825
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250913_17944757442045182_2.jpg",
     "source": "instagram",
     "media_id": "17944757442045182",
     "part": 2,
@@ -339,10 +407,14 @@
     "comments": 0,
     "reach": 892,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      660,
+      825
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250913_17944757442045182_3.jpg",
     "source": "instagram",
     "media_id": "17944757442045182",
     "part": 3,
@@ -358,10 +430,14 @@
     "comments": 0,
     "reach": 892,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1280,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250911_18046859909329563_0.jpg",
     "source": "instagram",
     "media_id": "18046859909329563",
     "part": 0,
@@ -377,10 +453,14 @@
     "comments": 0,
     "reach": 1198,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1138
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250906_18084714688906794_0.jpg",
     "source": "instagram",
     "media_id": "18084714688906794",
     "part": 0,
@@ -396,10 +476,14 @@
     "comments": 0,
     "reach": 1380,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      370,
+      207
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250906_18084714688906794_1.jpg",
     "source": "instagram",
     "media_id": "18084714688906794",
     "part": 1,
@@ -415,10 +499,14 @@
     "comments": 0,
     "reach": 1380,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      370,
+      207
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250906_18084714688906794_2.jpg",
     "source": "instagram",
     "media_id": "18084714688906794",
     "part": 2,
@@ -434,10 +522,14 @@
     "comments": 0,
     "reach": 1380,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      370,
+      207
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250906_18084714688906794_3.jpg",
     "source": "instagram",
     "media_id": "18084714688906794",
     "part": 3,
@@ -453,10 +545,14 @@
     "comments": 0,
     "reach": 1380,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      557,
+      313
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250906_18084714688906794_4.jpg",
     "source": "instagram",
     "media_id": "18084714688906794",
     "part": 4,
@@ -472,10 +568,14 @@
     "comments": 0,
     "reach": 1380,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      772,
+      435
+    ]
   },
   {
-    "file": null,
+    "file": "library/okei/ig_20250906_18042282689380801_0.jpg",
     "source": "instagram",
     "media_id": "18042282689380801",
     "part": 0,
@@ -491,6 +591,10 @@
     "comments": 0,
     "reach": 1967,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   }
 ]

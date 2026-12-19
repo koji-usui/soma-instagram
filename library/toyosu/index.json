@@ -370,7 +370,7 @@
     "skip": false
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20261215_18396357340233983_0.jpg",
     "source": "instagram",
     "media_id": "18396357340233983",
     "part": 0,
@@ -386,10 +386,14 @@
     "comments": 0,
     "reach": 200,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1040,
+      1280
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20260524_18114507847829949_0.jpg",
     "source": "instagram",
     "media_id": "18114507847829949",
     "part": 0,
@@ -405,10 +409,14 @@
     "comments": 0,
     "reach": 990,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      405
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20260524_18114507847829949_1.jpg",
     "source": "instagram",
     "media_id": "18114507847829949",
     "part": 1,
@@ -424,10 +432,14 @@
     "comments": 0,
     "reach": 990,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1600,
+      901
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20260206_18106697314782700_0.jpg",
     "source": "instagram",
     "media_id": "18106697314782700",
     "part": 0,
@@ -443,10 +455,14 @@
     "comments": 0,
     "reach": 814,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1046,
+      1308
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20260205_18304059781276908_0.jpg",
     "source": "instagram",
     "media_id": "18304059781276908",
     "part": 0,
@@ -462,10 +478,14 @@
     "comments": 0,
     "reach": 1059,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20260205_17910224319321623_0.jpg",
     "source": "instagram",
     "media_id": "17910224319321623",
     "part": 0,
@@ -481,10 +501,14 @@
     "comments": 1,
     "reach": 667,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1240,
+      1550
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20260203_18085586897129366_0.jpg",
     "source": "instagram",
     "media_id": "18085586897129366",
     "part": 0,
@@ -500,10 +524,14 @@
     "comments": 0,
     "reach": 390,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1080,
+      1350
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20260202_18129585850521600_0.jpg",
     "source": "instagram",
     "media_id": "18129585850521600",
     "part": 0,
@@ -519,10 +547,14 @@
     "comments": 0,
     "reach": 259,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1251,
+      1564
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250919_18080589601781796_0.jpg",
     "source": "instagram",
     "media_id": "18080589601781796",
     "part": 0,
@@ -538,10 +570,14 @@
     "comments": 0,
     "reach": 285,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1080
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250919_18080589601781796_1.jpg",
     "source": "instagram",
     "media_id": "18080589601781796",
     "part": 1,
@@ -557,10 +593,14 @@
     "comments": 0,
     "reach": 285,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1080
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250919_18080589601781796_2.jpg",
     "source": "instagram",
     "media_id": "18080589601781796",
     "part": 2,
@@ -576,10 +616,14 @@
     "comments": 0,
     "reach": 285,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1080
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250917_17937463356077265_0.jpg",
     "source": "instagram",
     "media_id": "17937463356077265",
     "part": 0,
@@ -595,10 +639,14 @@
     "comments": 0,
     "reach": 294,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1003,
+      1003
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250916_18155937997387892_0.jpg",
     "source": "instagram",
     "media_id": "18155937997387892",
     "part": 0,
@@ -614,10 +662,14 @@
     "comments": 0,
     "reach": 253,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1200,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250911_17916492630176538_0.jpg",
     "source": "instagram",
     "media_id": "17916492630176538",
     "part": 0,
@@ -633,10 +685,14 @@
     "comments": 0,
     "reach": 301,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1200,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250910_18082220365738366_0.jpg",
     "source": "instagram",
     "media_id": "18082220365738366",
     "part": 0,
@@ -652,10 +708,14 @@
     "comments": 0,
     "reach": 312,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1200,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250908_18079835536942525_0.jpg",
     "source": "instagram",
     "media_id": "18079835536942525",
     "part": 0,
@@ -671,10 +731,14 @@
     "comments": 0,
     "reach": 292,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1440
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250908_18079835536942525_1.jpg",
     "source": "instagram",
     "media_id": "18079835536942525",
     "part": 1,
@@ -690,10 +754,14 @@
     "comments": 0,
     "reach": 292,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1440
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250907_18055869545432574_0.jpg",
     "source": "instagram",
     "media_id": "18055869545432574",
     "part": 0,
@@ -709,10 +777,14 @@
     "comments": 0,
     "reach": 817,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250906_17983959050894605_0.jpg",
     "source": "instagram",
     "media_id": "17983959050894605",
     "part": 0,
@@ -728,10 +800,14 @@
     "comments": 0,
     "reach": 340,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1440
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250906_17983959050894605_1.jpg",
     "source": "instagram",
     "media_id": "17983959050894605",
     "part": 1,
@@ -747,10 +823,14 @@
     "comments": 0,
     "reach": 340,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1440
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250904_18072797144035603_0.jpg",
     "source": "instagram",
     "media_id": "18072797144035603",
     "part": 0,
@@ -766,10 +846,14 @@
     "comments": 0,
     "reach": 669,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20250903_18025230950739392_0.jpg",
     "source": "instagram",
     "media_id": "18025230950739392",
     "part": 0,
@@ -785,10 +869,14 @@
     "comments": 0,
     "reach": 234,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      976,
+      890
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20240307_18312169216125302_0.jpg",
     "source": "instagram",
     "media_id": "18312169216125302",
     "part": 0,
@@ -802,10 +890,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 27,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1002
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20240307_18312169216125302_1.jpg",
     "source": "instagram",
     "media_id": "18312169216125302",
     "part": 1,
@@ -819,10 +911,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 27,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      995
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20240307_18312169216125302_2.jpg",
     "source": "instagram",
     "media_id": "18312169216125302",
     "part": 2,
@@ -836,10 +932,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 27,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      998
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20240206_17876083104032714_0.jpg",
     "source": "instagram",
     "media_id": "17876083104032714",
     "part": 0,
@@ -853,10 +953,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 32,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1080
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20240206_17876083104032714_1.jpg",
     "source": "instagram",
     "media_id": "17876083104032714",
     "part": 1,
@@ -870,10 +974,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 32,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1080
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20240126_18025663891820648_0.jpg",
     "source": "instagram",
     "media_id": "18025663891820648",
     "part": 0,
@@ -887,10 +995,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 46,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1208,
+      893
+    ]
   },
   {
-    "file": null,
+    "file": "library/toyosu/ig_20240126_18025663891820648_1.jpg",
     "source": "instagram",
     "media_id": "18025663891820648",
     "part": 1,
@@ -904,6 +1016,10 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 46,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      803,
+      597
+    ]
   }
 ]

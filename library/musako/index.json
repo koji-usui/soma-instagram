@@ -1,6 +1,6 @@
 [
   {
-    "file": null,
+    "file": "library/musako/ig_20261215_17877943539602053_0.jpg",
     "source": "instagram",
     "media_id": "17877943539602053",
     "part": 0,
@@ -16,10 +16,14 @@
     "comments": 0,
     "reach": 166,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1040,
+      1280
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20261119_18130555387847629_0.jpg",
     "source": "instagram",
     "media_id": "18130555387847629",
     "part": 0,
@@ -35,10 +39,14 @@
     "comments": 0,
     "reach": 647,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1437,
+      885
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20261119_18130555387847629_1.jpg",
     "source": "instagram",
     "media_id": "18130555387847629",
     "part": 1,
@@ -54,10 +62,14 @@
     "comments": 0,
     "reach": 647,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1102,
+      678
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20261102_18101503682386065_0.jpg",
     "source": "instagram",
     "media_id": "18101503682386065",
     "part": 0,
@@ -73,10 +85,14 @@
     "comments": 0,
     "reach": 384,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1600,
+      1201
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20261102_18101503682386065_1.jpg",
     "source": "instagram",
     "media_id": "18101503682386065",
     "part": 1,
@@ -92,10 +108,14 @@
     "comments": 0,
     "reach": 384,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1600,
+      1203
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20261024_18114040592172715_0.jpg",
     "source": "instagram",
     "media_id": "18114040592172715",
     "part": 0,
@@ -111,10 +131,14 @@
     "comments": 0,
     "reach": 679,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1600,
+      1200
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20261024_18114040592172715_1.jpg",
     "source": "instagram",
     "media_id": "18114040592172715",
     "part": 1,
@@ -130,10 +154,14 @@
     "comments": 0,
     "reach": 679,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1600,
+      1200
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20261024_18114040592172715_2.jpg",
     "source": "instagram",
     "media_id": "18114040592172715",
     "part": 2,
@@ -149,10 +177,14 @@
     "comments": 0,
     "reach": 679,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1600,
+      1203
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20261009_17910027081308995_0.jpg",
     "source": "instagram",
     "media_id": "17910027081308995",
     "part": 0,
@@ -168,10 +200,14 @@
     "comments": 5,
     "reach": 743,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20261008_17912955402494345_0.jpg",
     "source": "instagram",
     "media_id": "17912955402494345",
     "part": 0,
@@ -187,10 +223,14 @@
     "comments": 1,
     "reach": 1013,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260818_18085653557469415_0.jpg",
     "source": "instagram",
     "media_id": "18085653557469415",
     "part": 0,
@@ -206,10 +246,14 @@
     "comments": 3,
     "reach": 958,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1168,
+      1557
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260818_18085653557469415_1.jpg",
     "source": "instagram",
     "media_id": "18085653557469415",
     "part": 1,
@@ -225,10 +269,14 @@
     "comments": 3,
     "reach": 958,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      960
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260530_18133435063501255_0.jpg",
     "source": "instagram",
     "media_id": "18133435063501255",
     "part": 0,
@@ -244,10 +292,14 @@
     "comments": 0,
     "reach": 953,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1080
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260530_18133435063501255_1.jpg",
     "source": "instagram",
     "media_id": "18133435063501255",
     "part": 1,
@@ -263,10 +315,14 @@
     "comments": 0,
     "reach": 953,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1080
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260530_18133435063501255_2.jpg",
     "source": "instagram",
     "media_id": "18133435063501255",
     "part": 2,
@@ -282,10 +338,14 @@
     "comments": 0,
     "reach": 953,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1080
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260416_18100792211301318_0.jpg",
     "source": "instagram",
     "media_id": "18100792211301318",
     "part": 0,
@@ -301,10 +361,14 @@
     "comments": 0,
     "reach": 4332,
     "saved": 4,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      960
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260416_18100792211301318_1.jpg",
     "source": "instagram",
     "media_id": "18100792211301318",
     "part": 1,
@@ -320,10 +384,14 @@
     "comments": 0,
     "reach": 4332,
     "saved": 4,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1200,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260415_18083271326579648_0.jpg",
     "source": "instagram",
     "media_id": "18083271326579648",
     "part": 0,
@@ -339,10 +407,14 @@
     "comments": 0,
     "reach": 1746,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260414_18148191865467008_0.jpg",
     "source": "instagram",
     "media_id": "18148191865467008",
     "part": 0,
@@ -358,10 +430,14 @@
     "comments": 0,
     "reach": 1516,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      405
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260414_18148191865467008_1.jpg",
     "source": "instagram",
     "media_id": "18148191865467008",
     "part": 1,
@@ -377,10 +453,14 @@
     "comments": 0,
     "reach": 1516,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      812
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260413_18095604034869481_0.jpg",
     "source": "instagram",
     "media_id": "18095604034869481",
     "part": 0,
@@ -396,10 +476,14 @@
     "comments": 0,
     "reach": 1339,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      945,
+      1260
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260413_18095604034869481_1.jpg",
     "source": "instagram",
     "media_id": "18095604034869481",
     "part": 1,
@@ -415,10 +499,14 @@
     "comments": 0,
     "reach": 1339,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      960
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260413_18095604034869481_2.jpg",
     "source": "instagram",
     "media_id": "18095604034869481",
     "part": 2,
@@ -434,10 +522,14 @@
     "comments": 0,
     "reach": 1339,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1200,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260412_18076793456164769_0.jpg",
     "source": "instagram",
     "media_id": "18076793456164769",
     "part": 0,
@@ -453,10 +545,14 @@
     "comments": 0,
     "reach": 1185,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      663,
+      443
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260412_18076793456164769_1.jpg",
     "source": "instagram",
     "media_id": "18076793456164769",
     "part": 1,
@@ -472,10 +568,14 @@
     "comments": 0,
     "reach": 1185,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      784,
+      525
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260412_18076793456164769_2.jpg",
     "source": "instagram",
     "media_id": "18076793456164769",
     "part": 2,
@@ -491,10 +591,14 @@
     "comments": 0,
     "reach": 1185,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      967
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260411_17977000625847804_0.jpg",
     "source": "instagram",
     "media_id": "17977000625847804",
     "part": 0,
@@ -510,10 +614,14 @@
     "comments": 0,
     "reach": 1105,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1200,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260411_17977000625847804_1.jpg",
     "source": "instagram",
     "media_id": "17977000625847804",
     "part": 1,
@@ -529,10 +637,14 @@
     "comments": 0,
     "reach": 1105,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      518,
+      688
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260411_17977000625847804_2.jpg",
     "source": "instagram",
     "media_id": "17977000625847804",
     "part": 2,
@@ -548,10 +660,14 @@
     "comments": 0,
     "reach": 1105,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1200,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260411_17977000625847804_3.jpg",
     "source": "instagram",
     "media_id": "17977000625847804",
     "part": 3,
@@ -567,10 +683,14 @@
     "comments": 0,
     "reach": 1105,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1206,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260410_18342605104246612_0.jpg",
     "source": "instagram",
     "media_id": "18342605104246612",
     "part": 0,
@@ -586,10 +706,14 @@
     "comments": 0,
     "reach": 1059,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      688
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260410_18342605104246612_1.jpg",
     "source": "instagram",
     "media_id": "18342605104246612",
     "part": 1,
@@ -605,10 +729,14 @@
     "comments": 0,
     "reach": 1059,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1380
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260410_18342605104246612_2.jpg",
     "source": "instagram",
     "media_id": "18342605104246612",
     "part": 2,
@@ -624,10 +752,14 @@
     "comments": 0,
     "reach": 1059,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1380
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260410_18342605104246612_3.jpg",
     "source": "instagram",
     "media_id": "18342605104246612",
     "part": 3,
@@ -643,10 +775,14 @@
     "comments": 0,
     "reach": 1059,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1380
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260409_17896321689283899_0.jpg",
     "source": "instagram",
     "media_id": "17896321689283899",
     "part": 0,
@@ -662,10 +798,14 @@
     "comments": 0,
     "reach": 898,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      960
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260409_17896321689283899_1.jpg",
     "source": "instagram",
     "media_id": "17896321689283899",
     "part": 1,
@@ -681,10 +821,14 @@
     "comments": 0,
     "reach": 898,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1169,
+      1550
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260409_17896321689283899_2.jpg",
     "source": "instagram",
     "media_id": "17896321689283899",
     "part": 2,
@@ -700,10 +844,14 @@
     "comments": 0,
     "reach": 898,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1169,
+      1550
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260409_17896321689283899_3.jpg",
     "source": "instagram",
     "media_id": "17896321689283899",
     "part": 3,
@@ -719,10 +867,14 @@
     "comments": 0,
     "reach": 898,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1170,
+      1560
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260409_17896321689283899_4.jpg",
     "source": "instagram",
     "media_id": "17896321689283899",
     "part": 4,
@@ -738,10 +890,14 @@
     "comments": 0,
     "reach": 898,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1200,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260408_17867365329664822_0.jpg",
     "source": "instagram",
     "media_id": "17867365329664822",
     "part": 0,
@@ -757,10 +913,14 @@
     "comments": 0,
     "reach": 1646,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260407_18017587484820928_0.jpg",
     "source": "instagram",
     "media_id": "18017587484820928",
     "part": 0,
@@ -776,10 +936,14 @@
     "comments": 0,
     "reach": 988,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260406_18073597721296200_0.jpg",
     "source": "instagram",
     "media_id": "18073597721296200",
     "part": 0,
@@ -795,10 +959,14 @@
     "comments": 0,
     "reach": 746,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      960
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260406_18073597721296200_1.jpg",
     "source": "instagram",
     "media_id": "18073597721296200",
     "part": 1,
@@ -814,10 +982,14 @@
     "comments": 0,
     "reach": 746,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1170,
+      1560
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260406_18073597721296200_2.jpg",
     "source": "instagram",
     "media_id": "18073597721296200",
     "part": 2,
@@ -833,10 +1005,14 @@
     "comments": 0,
     "reach": 746,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1169,
+      1550
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260406_18073597721296200_3.jpg",
     "source": "instagram",
     "media_id": "18073597721296200",
     "part": 3,
@@ -852,10 +1028,14 @@
     "comments": 0,
     "reach": 746,
     "saved": 2,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1169,
+      1550
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260405_18331256641223923_0.jpg",
     "source": "instagram",
     "media_id": "18331256641223923",
     "part": 0,
@@ -871,10 +1051,14 @@
     "comments": 0,
     "reach": 1267,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260404_18106301005700071_0.jpg",
     "source": "instagram",
     "media_id": "18106301005700071",
     "part": 0,
@@ -890,10 +1074,14 @@
     "comments": 0,
     "reach": 679,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1169,
+      1461
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260404_18106301005700071_1.jpg",
     "source": "instagram",
     "media_id": "18106301005700071",
     "part": 1,
@@ -909,10 +1097,14 @@
     "comments": 0,
     "reach": 679,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      900
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260403_18524890513075368_0.jpg",
     "source": "instagram",
     "media_id": "18524890513075368",
     "part": 0,
@@ -928,10 +1120,14 @@
     "comments": 0,
     "reach": 753,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1169,
+      1461
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260403_18524890513075368_1.jpg",
     "source": "instagram",
     "media_id": "18524890513075368",
     "part": 1,
@@ -947,10 +1143,14 @@
     "comments": 0,
     "reach": 753,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1169,
+      1461
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260403_18524890513075368_2.jpg",
     "source": "instagram",
     "media_id": "18524890513075368",
     "part": 2,
@@ -966,10 +1166,14 @@
     "comments": 0,
     "reach": 753,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1169,
+      1461
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260403_18524890513075368_3.jpg",
     "source": "instagram",
     "media_id": "18524890513075368",
     "part": 3,
@@ -985,10 +1189,14 @@
     "comments": 0,
     "reach": 753,
     "saved": 1,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      900
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260402_18101429104938869_0.jpg",
     "source": "instagram",
     "media_id": "18101429104938869",
     "part": 0,
@@ -1004,10 +1212,14 @@
     "comments": 1,
     "reach": 1159,
     "saved": 7,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1080,
+      1350
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260402_18101429104938869_1.jpg",
     "source": "instagram",
     "media_id": "18101429104938869",
     "part": 1,
@@ -1023,10 +1235,14 @@
     "comments": 1,
     "reach": 1159,
     "saved": 7,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1080,
+      1350
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260402_18101429104938869_2.jpg",
     "source": "instagram",
     "media_id": "18101429104938869",
     "part": 2,
@@ -1042,10 +1258,14 @@
     "comments": 1,
     "reach": 1159,
     "saved": 7,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      900
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260401_17859901101653526_0.jpg",
     "source": "instagram",
     "media_id": "17859901101653526",
     "part": 0,
@@ -1061,10 +1281,14 @@
     "comments": 0,
     "reach": 750,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1108,
+      1385
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260401_17859901101653526_1.jpg",
     "source": "instagram",
     "media_id": "17859901101653526",
     "part": 1,
@@ -1080,10 +1304,14 @@
     "comments": 0,
     "reach": 750,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1108,
+      1385
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260331_17918717727313635_0.jpg",
     "source": "instagram",
     "media_id": "17918717727313635",
     "part": 0,
@@ -1099,10 +1327,14 @@
     "comments": 0,
     "reach": 1355,
     "saved": 3,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      640,
+      1136
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260330_18080087579376861_0.jpg",
     "source": "instagram",
     "media_id": "18080087579376861",
     "part": 0,
@@ -1118,10 +1350,14 @@
     "comments": 0,
     "reach": 556,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1080,
+      1350
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260330_18080087579376861_1.jpg",
     "source": "instagram",
     "media_id": "18080087579376861",
     "part": 1,
@@ -1137,10 +1373,14 @@
     "comments": 0,
     "reach": 556,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      900
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260328_17904580350392301_0.jpg",
     "source": "instagram",
     "media_id": "17904580350392301",
     "part": 0,
@@ -1156,10 +1396,14 @@
     "comments": 0,
     "reach": 653,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      720,
+      405
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260328_17904580350392301_1.jpg",
     "source": "instagram",
     "media_id": "17904580350392301",
     "part": 1,
@@ -1175,10 +1419,14 @@
     "comments": 0,
     "reach": 653,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      812
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260328_17855104026651544_0.jpg",
     "source": "instagram",
     "media_id": "17855104026651544",
     "part": 0,
@@ -1194,10 +1442,14 @@
     "comments": 0,
     "reach": 612,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1081
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260328_17855104026651544_1.jpg",
     "source": "instagram",
     "media_id": "17855104026651544",
     "part": 1,
@@ -1213,10 +1465,14 @@
     "comments": 0,
     "reach": 612,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1081
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260327_18305240731302674_0.jpg",
     "source": "instagram",
     "media_id": "18305240731302674",
     "part": 0,
@@ -1232,10 +1488,14 @@
     "comments": 0,
     "reach": 608,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1071
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260327_18305240731302674_1.jpg",
     "source": "instagram",
     "media_id": "18305240731302674",
     "part": 1,
@@ -1251,10 +1511,14 @@
     "comments": 0,
     "reach": 608,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1440,
+      1078
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260326_18120034906556569_0.jpg",
     "source": "instagram",
     "media_id": "18120034906556569",
     "part": 0,
@@ -1270,10 +1534,14 @@
     "comments": 0,
     "reach": 579,
     "saved": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1279,
+      1600
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260323_17863751544535438_0.jpg",
     "source": "instagram",
     "media_id": "17863751544535438",
     "part": 0,
@@ -1287,10 +1555,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 35,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1080,
+      1350
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260323_17863751544535438_1.jpg",
     "source": "instagram",
     "media_id": "17863751544535438",
     "part": 1,
@@ -1304,10 +1576,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 35,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1080,
+      1350
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260319_18083828027008577_0.jpg",
     "source": "instagram",
     "media_id": "18083828027008577",
     "part": 0,
@@ -1321,10 +1597,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 26,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1080,
+      1350
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260319_18083828027008577_1.jpg",
     "source": "instagram",
     "media_id": "18083828027008577",
     "part": 1,
@@ -1338,10 +1618,14 @@
     "media_type": "CAROUSEL_ALBUM",
     "likes": 26,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      1080,
+      1350
+    ]
   },
   {
-    "file": null,
+    "file": "library/musako/ig_20260117_18101294842830377_0.jpg",
     "source": "instagram",
     "media_id": "18101294842830377",
     "part": 0,
@@ -1355,6 +1639,10 @@
     "media_type": "IMAGE",
     "likes": 8,
     "comments": 0,
-    "download_error": "download failed (HTTP 000): curl: (56) CONNECT tunnel failed, response 403"
+    "download_error": null,
+    "size": [
+      624,
+      624
+    ]
   }
 ]
