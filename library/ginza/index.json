@@ -1,5 +1,16 @@
 [
   {
+    "file": "library/ginza/local_ginza_sumibi.jpg",
+    "source": "local",
+    "note": "炭火焼き（串と焼き魚を炭火で焼いているところ）。本人の指示で銀座店に使う（2026-12-19）",
+    "original": "炭火焼き風景.JPG",
+    "sha1": "6dffaa3d56f2372d146eca8129c9c8bb2ab0f9ec",
+    "size": [1600, 1067],
+    "added_at": "2026-12-19T14:43:00+09:00",
+    "used": [],
+    "skip": false
+  },
+  {
     "file": "library/ginza/local_ginza_big-mountain.jpg",
     "source": "local",
     "note": "まぐろビックマウンテン（まぐろを山のように盛った丼。いくらと大葉をのせて）",
