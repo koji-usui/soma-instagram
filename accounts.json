@@ -1,0 +1,53 @@
+{
+  "ginza": {
+    "name": "銀座店",
+    "username": "magurosoumasuisan",
+    "ig_user_id": "17841448542452633",
+    "page_id": "728400581308374",
+    "enabled": true
+  },
+  "ginza_sushi": {
+    "name": "銀座鮨処",
+    "username": "sushisoumasuisan",
+    "ig_user_id": "17841463217957932",
+    "page_id": "171334552731819",
+    "enabled": true
+  },
+  "toyosu": {
+    "name": "豊洲店",
+    "username": "soumasuisan_toyosu",
+    "ig_user_id": "17841464396699130",
+    "page_id": "1519152814613388",
+    "enabled": true
+  },
+  "musako": {
+    "name": "武蔵小山店",
+    "username": "soma.musako",
+    "ig_user_id": "17841480060565349",
+    "page_id": "1509878348878563",
+    "enabled": true
+  },
+  "okei": {
+    "name": "おけいすし",
+    "username": "okeisushi.gaienmae",
+    "ig_user_id": "17841476792368018",
+    "page_id": "779128801948537",
+    "enabled": true
+  },
+  "fujimi": {
+    "name": "富士見店",
+    "username": "maguro_osashimi_syokudou",
+    "ig_user_id": null,
+    "page_id": "1441044905769161",
+    "enabled": false,
+    "note": "Instagram がまだページにつながっていない"
+  },
+  "la": {
+    "name": "SUSHI SOMA LA",
+    "username": "sushisoma.la",
+    "ig_user_id": null,
+    "page_id": null,
+    "enabled": false,
+    "note": "Facebook ページを作ってつなぐ予定"
+  }
+}
