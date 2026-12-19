@@ -55,6 +55,14 @@ a dish. When you cannot tell what a dish is from these sources, do not name it: 
 store, the mood or tuna in general, or pick another photo. Items in "売っていない" or "分からない" in
 `stores/<store>.md` are never shown or named.
 
+Two more rules:
+- **Event and limited items.** If the past post a photo came from presents the dish as an event or a
+  one-off (やりすぎシリーズ, 無くなり次第終了, 数量限定, 本日の…, 入荷しましたら, チャレンジ, a course
+  of the day), do not use that photo unless `stores/<store>.md` lists the dish as sold now. Showing it
+  would make guests expect a dish that may not be there.
+- **The shop itself.** Do not describe seats, a counter, private rooms, the view, the staff or the
+  service unless `stores/<store>.md` says so.
+
 ## 3. Photos
 
 `python3 scripts/studio.py photos --store <store>` lists the store's photos, least recently used first.
