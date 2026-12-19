@@ -491,6 +491,34 @@
         "en": "Tuna sashimi platter.",
         "pos": "70% 50%"
       }
+    },
+    {
+      "id": "20270108-ginza-charcoal-grill",
+      "store": "ginza",
+      "title": "炭火焼き",
+      "publish_at": "2027-01-08T11:00:00+09:00",
+      "images": [
+        "posts/20270108-ginza-charcoal-grill/1.jpg"
+      ],
+      "caption_file": "posts/20270108-ginza-charcoal-grill/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/ginza/local_ginza_sumibi.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "炭の香り、じっくりと。",
+        "sub": "串と焼き魚を、炭火でじっくり。",
+        "en": "Over charcoal.",
+        "pos": "50% 60%"
+      }
     }
   ],
   "processed_messages": [
