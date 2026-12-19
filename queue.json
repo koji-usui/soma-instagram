@@ -241,34 +241,6 @@
       "error": null
     },
     {
-      "id": "20270105-ginza-newyear-bowl",
-      "store": "ginza",
-      "title": "新年の丼",
-      "publish_at": "2027-01-05T11:00:00+09:00",
-      "images": [
-        "posts/20270105-ginza-newyear-bowl/1.jpg"
-      ],
-      "caption_file": "posts/20270105-ginza-newyear-bowl/caption.txt",
-      "status": "draft",
-      "batch": null,
-      "no": null,
-      "approved_at": null,
-      "approval_msg": null,
-      "attempts": 0,
-      "media_id": null,
-      "permalink": null,
-      "published_at": null,
-      "error": null,
-      "photo": "library/ginza/ig_20260414_18129972172563696_2.jpg",
-      "made_by": "auto",
-      "render": {
-        "copy": "年明けも、まぐろを。",
-        "sub": "1月5日（火）から営業します",
-        "en": "Happy New Year.",
-        "pos": "50% 0%"
-      }
-    },
-    {
       "id": "20270105-ginza_sushi-toro-nigiri",
       "store": "ginza_sushi",
       "title": "新年のとろ握り",
@@ -381,14 +353,14 @@
       }
     },
     {
-      "id": "20270108-ginza-tuna-pile",
+      "id": "20270105-ginza-newyear-mountain",
       "store": "ginza",
-      "title": "まぐろ山盛り",
-      "publish_at": "2027-01-08T11:00:00+09:00",
+      "title": "営業再開とビックマウンテン",
+      "publish_at": "2027-01-05T11:00:00+09:00",
       "images": [
-        "posts/20270108-ginza-tuna-pile/1.jpg"
+        "posts/20270105-ginza-newyear-mountain/1.jpg"
       ],
-      "caption_file": "posts/20270108-ginza-tuna-pile/caption.txt",
+      "caption_file": "posts/20270105-ginza-newyear-mountain/caption.txt",
       "status": "draft",
       "batch": null,
       "no": null,
@@ -399,13 +371,13 @@
       "permalink": null,
       "published_at": null,
       "error": null,
-      "photo": "library/ginza/ig_20260707_18114583219925250_2.jpg",
+      "photo": "library/ginza/local_ginza_big-mountain.jpg",
       "made_by": "auto",
       "render": {
-        "copy": "まぐろの、山盛り。",
-        "sub": "器からあふれる、まぐろの丼",
-        "en": "Piled high.",
-        "pos": "50% 45%"
+        "copy": "新年も、まぐろの山を。",
+        "sub": "1月5日（火）から営業します",
+        "en": "Happy New Year.",
+        "pos": "42% 50%"
       }
     },
     {
@@ -465,34 +437,6 @@
       }
     },
     {
-      "id": "20270108-musako-grilled-tuna",
-      "store": "musako",
-      "title": "焼きまぐろ",
-      "publish_at": "2027-01-08T11:00:00+09:00",
-      "images": [
-        "posts/20270108-musako-grilled-tuna/1.jpg"
-      ],
-      "caption_file": "posts/20270108-musako-grilled-tuna/caption.txt",
-      "status": "draft",
-      "batch": null,
-      "no": null,
-      "approved_at": null,
-      "approval_msg": null,
-      "attempts": 0,
-      "media_id": null,
-      "permalink": null,
-      "published_at": null,
-      "error": null,
-      "photo": "library/musako/ig_20260530_18133435063501255_2.jpg",
-      "made_by": "auto",
-      "render": {
-        "copy": "まぐろを、こんがりと。",
-        "sub": "寒い日に、ゆっくり味わう一皿",
-        "en": "Grilled tuna.",
-        "pos": "50% 50%"
-      }
-    },
-    {
       "id": "20270108-okei-nigiri-set",
       "store": "okei",
       "title": "握りの盛り合わせ",
@@ -518,6 +462,34 @@
         "sub": "ゆっくり選んで、味わって",
         "en": "Assorted nigiri.",
         "pos": "50% 50%"
+      }
+    },
+    {
+      "id": "20270108-musako-souma-mori",
+      "store": "musako",
+      "title": "名物 相馬水産盛り",
+      "publish_at": "2027-01-08T11:00:00+09:00",
+      "images": [
+        "posts/20270108-musako-souma-mori/1.jpg"
+      ],
+      "caption_file": "posts/20270108-musako-souma-mori/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/musako/local_musako_souma-mori.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "名物の、まぐろ盛り。",
+        "sub": "相馬水産盛りを、ぜひ",
+        "en": "Tuna sashimi platter.",
+        "pos": "70% 50%"
       }
     }
   ],
