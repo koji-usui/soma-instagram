@@ -121,14 +121,14 @@
       "error": null
     },
     {
-      "id": "20261229-toyosu-negitoro-pizza",
+      "id": "20261229-toyosu-yakidai",
       "store": "toyosu",
-      "title": "ネギトロのピザ",
+      "title": "年の瀬の焼きたて（焼台の串）",
       "publish_at": "2026-12-29T11:00:00+09:00",
       "images": [
-        "posts/20261229-toyosu-negitoro-pizza/1.jpg"
+        "posts/20261229-toyosu-yakidai/1.jpg"
       ],
-      "caption_file": "posts/20261229-toyosu-negitoro-pizza/caption.txt",
+      "caption_file": "posts/20261229-toyosu-yakidai/caption.txt",
       "status": "draft",
       "batch": null,
       "no": null,
