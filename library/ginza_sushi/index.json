@@ -765,7 +765,12 @@
     "part": 0,
     "video_thumb": false,
     "added_at": "2026-12-19T13:25:45+09:00",
-    "used": [],
+    "used": [
+      {
+        "post": "20270108-ginza_sushi-akami-nigiri",
+        "at": "2027-01-08T11:00:00+09:00"
+      }
+    ],
     "skip": false,
     "permalink": "https://www.instagram.com/p/C0LUc-ePlgh/",
     "posted_at": "2023-11-28T04:48:20+0000",
@@ -903,7 +908,12 @@
     "part": 0,
     "video_thumb": false,
     "added_at": "2026-12-19T13:25:48+09:00",
-    "used": [],
+    "used": [
+      {
+        "post": "20270105-ginza_sushi-toro-nigiri",
+        "at": "2027-01-05T11:00:00+09:00"
+      }
+    ],
     "skip": false,
     "permalink": "https://www.instagram.com/p/C0DS35LRGJl/",
     "posted_at": "2023-11-25T02:00:36+0000",

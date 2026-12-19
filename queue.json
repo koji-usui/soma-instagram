@@ -239,6 +239,286 @@
       "permalink": null,
       "published_at": null,
       "error": null
+    },
+    {
+      "id": "20270105-ginza-newyear-bowl",
+      "store": "ginza",
+      "title": "新年の丼",
+      "publish_at": "2027-01-05T11:00:00+09:00",
+      "images": [
+        "posts/20270105-ginza-newyear-bowl/1.jpg"
+      ],
+      "caption_file": "posts/20270105-ginza-newyear-bowl/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/ginza/ig_20260414_18129972172563696_2.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "年明けも、まぐろを。",
+        "sub": "1月5日（火）から営業します",
+        "en": "Happy New Year.",
+        "pos": "50% 0%"
+      }
+    },
+    {
+      "id": "20270105-ginza_sushi-toro-nigiri",
+      "store": "ginza_sushi",
+      "title": "新年のとろ握り",
+      "publish_at": "2027-01-05T11:00:00+09:00",
+      "images": [
+        "posts/20270105-ginza_sushi-toro-nigiri/1.jpg"
+      ],
+      "caption_file": "posts/20270105-ginza_sushi-toro-nigiri/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/ginza_sushi/ig_20231125_18274455442082611_0.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "新年は、鮨から。",
+        "sub": "1月5日（火）から営業します",
+        "en": "Happy New Year.",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "id": "20270105-toyosu-katsusando",
+      "store": "toyosu",
+      "title": "新年の勝つサンド",
+      "publish_at": "2027-01-05T11:00:00+09:00",
+      "images": [
+        "posts/20270105-toyosu-katsusando/1.jpg"
+      ],
+      "caption_file": "posts/20270105-toyosu-katsusando/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/toyosu/local_toyosu_katsusando_6.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "新年も、勝つサンド。",
+        "sub": "まぐろのカツを、たっぷりと",
+        "en": "Tuna katsu sando.",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "id": "20270105-musako-maguro-don",
+      "store": "musako",
+      "title": "新年のまぐろ丼",
+      "publish_at": "2027-01-05T11:00:00+09:00",
+      "images": [
+        "posts/20270105-musako-maguro-don/1.jpg"
+      ],
+      "caption_file": "posts/20270105-musako-maguro-don/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/musako/ig_20260410_18342605104246612_1.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "新年の、まぐろ丼。",
+        "sub": "豊洲のまぐろ仲卸が営むお店",
+        "en": "A tuna bowl.",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "id": "20270105-okei-toro-nigiri",
+      "store": "okei",
+      "title": "新年のとろ握り",
+      "publish_at": "2027-01-05T11:00:00+09:00",
+      "images": [
+        "posts/20270105-okei-toro-nigiri/1.jpg"
+      ],
+      "caption_file": "posts/20270105-okei-toro-nigiri/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/okei/ig_20250913_18110176687548931_0.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "新年は、とろの握りから。",
+        "sub": "1月5日（火）から営業します",
+        "en": "Happy New Year.",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "id": "20270108-ginza-tuna-pile",
+      "store": "ginza",
+      "title": "まぐろ山盛り",
+      "publish_at": "2027-01-08T11:00:00+09:00",
+      "images": [
+        "posts/20270108-ginza-tuna-pile/1.jpg"
+      ],
+      "caption_file": "posts/20270108-ginza-tuna-pile/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/ginza/ig_20260707_18114583219925250_2.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "まぐろの、山盛り。",
+        "sub": "器からあふれる、まぐろの丼",
+        "en": "Piled high.",
+        "pos": "50% 45%"
+      }
+    },
+    {
+      "id": "20270108-ginza_sushi-akami-nigiri",
+      "store": "ginza_sushi",
+      "title": "赤身の握り",
+      "publish_at": "2027-01-08T11:00:00+09:00",
+      "images": [
+        "posts/20270108-ginza_sushi-akami-nigiri/1.jpg"
+      ],
+      "caption_file": "posts/20270108-ginza_sushi-akami-nigiri/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/ginza_sushi/ig_20231128_18022705987846739_0.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "赤身の、まっすぐな旨さ。",
+        "sub": "一貫ずつ、カウンターで",
+        "en": "One piece at a time.",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "id": "20270108-toyosu-akami-skewers",
+      "store": "toyosu",
+      "title": "赤身の串",
+      "publish_at": "2027-01-08T11:00:00+09:00",
+      "images": [
+        "posts/20270108-toyosu-akami-skewers/1.jpg"
+      ],
+      "caption_file": "posts/20270108-toyosu-akami-skewers/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/toyosu/local_toyosu_kushi-akami_2.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "まぐろ串、赤身をひと串。",
+        "sub": "歩きながら、まぐろを",
+        "en": "Fresh tuna skewers.",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "id": "20270108-musako-grilled-tuna",
+      "store": "musako",
+      "title": "焼きまぐろ",
+      "publish_at": "2027-01-08T11:00:00+09:00",
+      "images": [
+        "posts/20270108-musako-grilled-tuna/1.jpg"
+      ],
+      "caption_file": "posts/20270108-musako-grilled-tuna/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/musako/ig_20260530_18133435063501255_2.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "まぐろを、こんがりと。",
+        "sub": "寒い日に、ゆっくり味わう一皿",
+        "en": "Grilled tuna.",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "id": "20270108-okei-nigiri-set",
+      "store": "okei",
+      "title": "握りの盛り合わせ",
+      "publish_at": "2027-01-08T11:00:00+09:00",
+      "images": [
+        "posts/20270108-okei-nigiri-set/1.jpg"
+      ],
+      "caption_file": "posts/20270108-okei-nigiri-set/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/okei/ig_20250913_18110176687548931_1.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "握りを、いろいろ。",
+        "sub": "ゆっくり選んで、味わって",
+        "en": "Assorted nigiri.",
+        "pos": "50% 50%"
+      }
     }
   ],
   "processed_messages": [

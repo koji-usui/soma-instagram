@@ -282,7 +282,12 @@
     "part": 0,
     "video_thumb": false,
     "added_at": "2026-12-19T13:26:49+09:00",
-    "used": [],
+    "used": [
+      {
+        "post": "20270105-okei-toro-nigiri",
+        "at": "2027-01-05T11:00:00+09:00"
+      }
+    ],
     "skip": false,
     "permalink": "https://www.instagram.com/p/DOig703ESh-/",
     "posted_at": "2025-09-13T10:36:11+0000",
@@ -305,7 +310,12 @@
     "part": 1,
     "video_thumb": false,
     "added_at": "2026-12-19T13:26:49+09:00",
-    "used": [],
+    "used": [
+      {
+        "post": "20270108-okei-nigiri-set",
+        "at": "2027-01-08T11:00:00+09:00"
+      }
+    ],
     "skip": false,
     "permalink": "https://www.instagram.com/p/DOig703ESh-/",
     "posted_at": "2025-09-13T10:36:11+0000",

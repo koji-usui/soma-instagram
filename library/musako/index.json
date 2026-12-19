@@ -328,7 +328,12 @@
     "part": 2,
     "video_thumb": false,
     "added_at": "2026-12-19T13:26:17+09:00",
-    "used": [],
+    "used": [
+      {
+        "post": "20270108-musako-grilled-tuna",
+        "at": "2027-01-08T11:00:00+09:00"
+      }
+    ],
     "skip": false,
     "permalink": "https://www.instagram.com/p/DY9yjtJjz15/",
     "posted_at": "2026-05-30T14:03:36+0000",
@@ -719,7 +724,12 @@
     "part": 1,
     "video_thumb": false,
     "added_at": "2026-12-19T13:26:24+09:00",
-    "used": [],
+    "used": [
+      {
+        "post": "20270105-musako-maguro-don",
+        "at": "2027-01-05T11:00:00+09:00"
+      }
+    ],
     "skip": false,
     "permalink": "https://www.instagram.com/p/DW81GRoj8Qn/",
     "posted_at": "2026-04-10T12:03:46+0000",
