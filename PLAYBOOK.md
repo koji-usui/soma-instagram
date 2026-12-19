@@ -5,6 +5,37 @@ enabled store in `accounts.json`, then emails them to the owner. Nothing is post
 owner's OK by email. Tools: `scripts/studio.py` (photos, pictures, drafts) and `scripts/igq.py`
 (queue, approval email, publishing).
 
+## 0. Photos the owner sends by email
+
+The owner sends new photos from usui@somasuisan.com to the connected Gmail with the subject
+「写真 店名」 (the body may say what the dish is). Search with the Gmail connector:
+`from:usui@somasuisan.com has:attachment subject:写真 newer_than:10d`.
+
+Which store: read the subject first, then the body. Match these words only:
+
+| store | words |
+|---|---|
+| ginza | 銀座店, コリドー |
+| ginza_sushi | 鮨処, 銀座鮨, 寿司処 |
+| toyosu | 豊洲, 千客万来 |
+| musako | 武蔵小山, むさこ |
+| okei | おけい, 外苑前 |
+| fujimi | 富士見 |
+| la | LA, SOMA LA, ハリウッド |
+
+「銀座」 alone, two stores, or no store word: do not guess. Import nothing from that email and say
+in the email note: 「件名『…』の写真は店が分からないため取り込んでいません。件名を『写真 店名』にして送り直してください」.
+
+For each image attachment (jpg, jpeg, png, heic, heif; not pdf or video) of each message:
+1. `grep -rl '"msg": "<messageId>"' library/*/index.json` — if found, this message was already imported; skip it.
+2. Get the file with the connector's `download_gmail_attachment` (messageId + filename). Find where
+   it was saved: the path in the tool result, or else the newest image file under /tmp or
+   ~/.claude created after you started the download. HEIC/HEIF: run `pip install -q pillow-heif` once first.
+3. `python3 scripts/studio.py add-photo --store <key> --file <path> --source mail --msg <messageId> --note "<what the email says about the photo, short; empty if nothing>"`
+4. Read the new library file. If it shows a recognisable face, a document or mostly text, run
+   `studio.py skip` on it (see section 3).
+If an attachment cannot be saved to a file, say so in the email note with the file name.
+
 ## 1. Slots
 
 `python3 scripts/studio.py slots --week-of <next Monday>` lists each store's posting slots

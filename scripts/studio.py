@@ -45,6 +45,12 @@ import igq  # noqa: E402  (same folder: queue, accounts, Graph helpers)
 
 from PIL import Image, ImageOps  # noqa: E402
 
+try:  # iPhone photos (HEIC) need `pip install pillow-heif`; without it they cannot be opened
+    from pillow_heif import register_heif_opener
+    register_heif_opener()
+except ImportError:
+    pass
+
 ROOT = igq.ROOT
 LIB = ROOT / "library"
 TPL = ROOT / "templates"
