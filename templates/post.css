@@ -1,0 +1,19 @@
+/* 1080x1350 Instagram post: photo on top (1080x1000), navy band below.
+   Same look as the hand-made Japan posts of December 2026 (posts.css, .jpn). */
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#343D61}
+.post{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--ink)}
+.mk{background:var(--mk) no-repeat center/contain}
+.jpn{--bg:#343D61;--ink:#FFFFFF;--muted:#D3D7E5;--gold:#C9A85C;--mk:url(img/soma_suisan_mark_light.png);font-family:'Noto Sans JP','IPAGothic',sans-serif;font-weight:400}
+.jpn .photo{position:absolute;left:0;top:0;width:1080px;height:1000px;background:var(--ph) no-repeat var(--pos,center)/cover}
+.jpn .band{position:absolute;left:0;right:0;top:1000px;bottom:0;border-top:4px solid var(--gold);padding:40px 64px 38px;display:flex;flex-direction:column}
+.jpn .copy{font-family:'Shippori Mincho','IPAMincho',serif;font-weight:700;font-size:58px;line-height:1.2;letter-spacing:.02em;white-space:nowrap}
+.jpn .copy.long{font-size:50px}
+.jpn .sub{margin-top:12px;font-size:27px;line-height:1.45;color:var(--muted)}
+.jpn .sub .en{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:31px;color:var(--gold)}
+.jpn .row{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.jpn .store{font-size:27px;font-weight:600;line-height:1.3}
+.jpn .addr{margin-top:2px;font-size:21px;line-height:1.3;color:var(--muted)}
+.jpn .mark{flex:none;display:flex;align-items:center;gap:12px}
+.jpn .mark .mk{width:84px;height:51px}
+.jpn.nomark .mark{display:none}

@@ -8,7 +8,7 @@ queue.json lists every post. A post moves through these states:
 Subcommands
   list    [--from YYYY-MM-DD] [--to YYYY-MM-DD]
   ask     --from D --to D --batch NAME      number the draft posts in the range for one email
-  email   --batch NAME [--out DIR]          write subject.txt and body.html for that email
+  email   --batch NAME [--out DIR] [--note-file F]   write subject.txt and body.html for that email
   decide  --batch NAME --msg GMAIL_ID [--ok all|1,2] [--ng 3,4]
   seen    --msg GMAIL_ID                    remember a reply that changed nothing
   publish [--run] [--now ISO] [--only ID] [--check-container]
@@ -132,6 +132,9 @@ def cmd_email(a):
         '</ul>'
         '<p>OK の返信がなかった投稿は出しません。返信は、それぞれの投稿の前の日までにお願いします。'
         '文を直したいときは、その番号を NG にして、直したい内容を書いてください。</p>'
+        + (f'<div style="background:#fff8e1;border-left:4px solid #C9A85C;padding:8px 12px;margin:10px 0;'
+           f'white-space:pre-wrap">{html.escape(Path(a.note_file).read_text(encoding="utf-8").strip())}</div>'
+           if a.note_file else '') +
         f'<table style="border-collapse:collapse;width:100%">{"".join(rows)}</table>'
         f'<p style="color:#777;font-size:12px">このメールは自動で送っています（{html.escape(a.batch)}）。</p>'
         '</div>')
@@ -340,6 +343,7 @@ def main():
     s = sub.add_parser("ask"); s.add_argument("--from", dest="frm", required=True)
     s.add_argument("--to", required=True); s.add_argument("--batch", required=True)
     s = sub.add_parser("email"); s.add_argument("--batch", required=True); s.add_argument("--out", default="/tmp/igq_email")
+    s.add_argument("--note-file", help="a short message shown above the posts (plain text)")
     s = sub.add_parser("decide"); s.add_argument("--batch", required=True); s.add_argument("--msg", required=True)
     s.add_argument("--ok"); s.add_argument("--ng")
     s = sub.add_parser("seen"); s.add_argument("--msg", required=True)

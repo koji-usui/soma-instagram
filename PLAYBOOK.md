@@ -1,0 +1,93 @@
+# Making the weekly drafts
+
+Every Monday the cloud task makes **next week's** Instagram drafts (Monday to Sunday) for every
+enabled store in `accounts.json`, then emails them to the owner. Nothing is posted without the
+owner's OK by email. Tools: `scripts/studio.py` (photos, pictures, drafts) and `scripts/igq.py`
+(queue, approval email, publishing).
+
+## 1. Slots
+
+`python3 scripts/studio.py slots --week-of <next Monday>` lists each store's posting slots
+(`post_days`, `post_time` in accounts.json: Tuesday and Friday 11:00). Make one draft per slot where
+`free` is true. Skip a slot when `closed_that_day` is true (the store is closed that day).
+
+## 2. Facts you may use
+
+- `stores/<store>.md`: the confirmed facts, the items that are no longer sold, and items that must
+  not be used yet.
+- The caption of the past post a photo came from, only if that post is at most 12 months old
+  (older menus may have changed). The `note` of a photo the owner sent by email.
+
+Never write what these do not say: no prices, opening hours, "limited", "today only", rankings
+("No.1", "人気1位"), grades or origins (本まぐろ, 天然, 産地), awards, health claims. Never invent
+a dish. When you cannot tell what a dish is from these sources, do not name it: write about the
+store, the mood or tuna in general, or pick another photo. Items in "売っていない" or "分からない" in
+`stores/<store>.md` are never shown or named.
+
+## 3. Photos
+
+`python3 scripts/studio.py photos --store <store>` lists the store's photos, least recently used first.
+A photo may only be used for the store whose library folder it is in.
+
+Look at each candidate (Read the jpg) before choosing. Prefer, in this order:
+1. photos the owner sent by email (`mail`) that were never used,
+2. photos not used in the last 8 weeks, with more reach / saves,
+3. anything else that is suitable.
+
+Never use, and mark with `studio.py skip --file <f> --reason <why>` so it is not offered again:
+recognisable faces of staff or guests, documents, receipts, screenshots, flyers or pictures that are
+mostly text or already designed with text, prices on the picture, items that are no longer sold,
+blurry, dark or very small pictures. Use a video thumbnail (`video`) only when nothing else is left.
+Do not use the same photo twice within 8 weeks, and do not show the same dish twice in a row for a store.
+
+If a store has no suitable photo for a slot, make no draft for it and say so in the email note
+("〇〇店の写真が足りません。写真を送ってください").
+
+## 4. The picture text
+
+- `--copy`: the headline, Japanese, up to 15 characters (16 to 20 is allowed, the font gets smaller),
+  calm and appetising, often ending with "。", like 「まぐろの、勝つサンド。」「年の瀬の豊洲で、焼きたてを。」
+- `--sub`: one short Japanese line, up to about 34 characters.
+- `--en`: up to about 4 English words, or leave it out. Example: "Hot off the grill."
+- `--pos`: CSS background-position so the food sits well in the 1080x1000 photo area, e.g. "50% 40%".
+- `--slug`: a few lowercase ascii words for the file name, e.g. `tuna-skewers`.
+
+## 5. The caption
+
+Same shape as `posts/20261222-toyosu-katsusando/caption.txt`:
+
+```
+<the headline>
+
+<1 to 3 short, polite sentences. Plain Japanese, no exaggeration, few or no emoji.>
+
+<plate_name from accounts.json>
+<plate_addr from accounts.json>
+
+<one simple English sentence>
+
+<8 to 12 hashtags: the store's tags from stores/<store>.md first, then 2 to 4 about the dish or season>
+```
+
+## 6. Season and variety
+
+Think about the week: New Year, 成人の日, 節分, バレンタイン, ひな祭り, お花見, GW, 母の日, 梅雨,
+夏休み, お盆, 敬老の日, 紅葉, 忘年会, 年末. Mention the season only in words; never claim a seasonal
+menu unless `stores/<store>.md` says it exists. Rotate the themes across the weeks: the signature
+dish, tuna and the wholesaler behind it, the shop and its mood, how to enjoy it.
+
+## 7. Learn from the results
+
+Before writing, look at the store's last 4 weeks: published posts in `queue.json` and their reach /
+saves / likes in `library/<store>/index.json` (harvest updates them). Lean towards the kind of photo
+and theme that did better. Add one line per store per week to `notes/learnings.md`
+(date, store, what did well, what you will try).
+
+## 8. Make and check
+
+1. Write the caption to a temporary file, then run
+   `python3 scripts/studio.py draft --store <s> --at <ISO time> --slug <slug> --title <短い題> --photo <library file> --copy ... --sub ... [--en ...] [--pos ...] --caption-file <file>`
+2. Read `posts/<id>/1.jpg` and check it: the headline fits on one line, nothing is cut off, the food
+   is well framed. Fix with `studio.py redraw --id <id> --pos ... --copy ...`, or `studio.py drop --id <id>`
+   and start again.
+3. Never edit queue.json, library index files or posts by hand; only through the scripts.

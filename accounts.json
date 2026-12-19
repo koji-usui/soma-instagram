@@ -4,35 +4,61 @@
     "username": "magurosoumasuisan",
     "ig_user_id": "17841448542452633",
     "page_id": "728400581308374",
-    "enabled": true
+    "enabled": true,
+    "plate_name": "まぐろ 相馬水産 銀座店",
+    "plate_addr": "銀座コリドー街",
+    "post_days": [1, 4],
+    "post_time": "11:00",
+    "closed": [["2026-12-31", "2027-01-04"]]
   },
   "ginza_sushi": {
     "name": "銀座鮨処",
     "username": "sushisoumasuisan",
     "ig_user_id": "17841463217957932",
     "page_id": "171334552731819",
-    "enabled": true
+    "enabled": true,
+    "plate_name": "銀座鮨処 まぐろ相馬水産",
+    "plate_addr": "東京都中央区銀座7-2-14 3F",
+    "post_days": [1, 4],
+    "post_time": "11:00",
+    "closed": [["2027-01-01", "2027-01-04"]]
   },
   "toyosu": {
     "name": "豊洲店",
     "username": "soumasuisan_toyosu",
     "ig_user_id": "17841464396699130",
     "page_id": "1519152814613388",
-    "enabled": true
+    "enabled": true,
+    "plate_name": "まぐろ相馬水産 豊洲店",
+    "plate_addr": "豊洲 千客万来 2F",
+    "post_days": [1, 4],
+    "post_time": "11:00",
+    "closed": []
   },
   "musako": {
     "name": "武蔵小山店",
     "username": "soma.musako",
     "ig_user_id": "17841480060565349",
     "page_id": "1509878348878563",
-    "enabled": true
+    "enabled": true,
+    "plate_name": "まぐろ相馬水産 武蔵小山店",
+    "plate_addr": "東京都品川区荏原3-8-5",
+    "post_days": [1, 4],
+    "post_time": "11:00",
+    "closed": []
   },
   "okei": {
     "name": "おけいすし",
     "username": "okeisushi.gaienmae",
     "ig_user_id": "17841476792368018",
     "page_id": "779128801948537",
-    "enabled": true
+    "enabled": true,
+    "plate_name": "おけいすし",
+    "plate_addr": "東京都渋谷区神宮前2-3-30",
+    "nomark": true,
+    "post_days": [1, 4],
+    "post_time": "11:00",
+    "closed": [["2027-01-01", "2027-01-04"]]
   },
   "fujimi": {
     "name": "富士見店",
@@ -40,7 +66,12 @@
     "ig_user_id": null,
     "page_id": "1441044905769161",
     "enabled": false,
-    "note": "Instagram がまだページにつながっていない"
+    "note": "Instagram がまだページにつながっていない",
+    "plate_name": "豊洲 相馬水産 まぐろお刺身食堂 富士見店",
+    "plate_addr": "千葉県浦安市富士見2-8-2",
+    "post_days": [1, 4],
+    "post_time": "11:00",
+    "closed": [["2027-01-01", "2027-01-04"]]
   },
   "la": {
     "name": "SUSHI SOMA LA",
