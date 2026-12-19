@@ -1,5 +1,16 @@
 [
   {
+    "file": "library/ginza/local_ginza_big-mountain.jpg",
+    "source": "local",
+    "note": "まぐろビックマウンテン（まぐろを山のように盛った丼。いくらと大葉をのせて）",
+    "original": "pop_800.png",
+    "sha1": "f9fb54faef33e74d0fa72bf23e51e6c727cb31b0",
+    "size": [800, 533],
+    "added_at": "2026-12-19T14:30:51+09:00",
+    "used": [],
+    "skip": false
+  },
+  {
     "file": "library/ginza/ig_20261127_18367551823247612_0.jpg",
     "source": "instagram",
     "media_id": "18367551823247612",
