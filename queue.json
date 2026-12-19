@@ -9,11 +9,11 @@
         "posts/20261222-toyosu-katsusando/1.jpg"
       ],
       "caption_file": "posts/20261222-toyosu-katsusando/caption.txt",
-      "status": "asked",
+      "status": "approved",
       "batch": "B20261219",
       "no": 1,
-      "approved_at": null,
-      "approval_msg": null,
+      "approved_at": "2026-12-19T12:56:29+09:00",
+      "approval_msg": "1a28c70bf9deb3b2",
       "attempts": 0,
       "media_id": null,
       "permalink": null,
@@ -29,11 +29,11 @@
         "posts/20261224-ginza-notice/1.jpg"
       ],
       "caption_file": "posts/20261224-ginza-notice/caption.txt",
-      "status": "asked",
+      "status": "approved",
       "batch": "B20261219",
       "no": 2,
-      "approved_at": null,
-      "approval_msg": null,
+      "approved_at": "2026-12-19T12:56:29+09:00",
+      "approval_msg": "1a28c70bf9deb3b2",
       "attempts": 0,
       "media_id": null,
       "permalink": null,
@@ -49,11 +49,11 @@
         "posts/20261224-ginza_sushi-notice/1.jpg"
       ],
       "caption_file": "posts/20261224-ginza_sushi-notice/caption.txt",
-      "status": "asked",
+      "status": "approved",
       "batch": "B20261219",
       "no": 3,
-      "approved_at": null,
-      "approval_msg": null,
+      "approved_at": "2026-12-19T12:56:29+09:00",
+      "approval_msg": "1a28c70bf9deb3b2",
       "attempts": 0,
       "media_id": null,
       "permalink": null,
@@ -69,11 +69,11 @@
         "posts/20261224-toyosu-notice/1.jpg"
       ],
       "caption_file": "posts/20261224-toyosu-notice/caption.txt",
-      "status": "asked",
+      "status": "approved",
       "batch": "B20261219",
       "no": 4,
-      "approved_at": null,
-      "approval_msg": null,
+      "approved_at": "2026-12-19T12:56:29+09:00",
+      "approval_msg": "1a28c70bf9deb3b2",
       "attempts": 0,
       "media_id": null,
       "permalink": null,
@@ -89,11 +89,11 @@
         "posts/20261224-musako-notice/1.jpg"
       ],
       "caption_file": "posts/20261224-musako-notice/caption.txt",
-      "status": "asked",
+      "status": "approved",
       "batch": "B20261219",
       "no": 5,
-      "approved_at": null,
-      "approval_msg": null,
+      "approved_at": "2026-12-19T12:56:29+09:00",
+      "approval_msg": "1a28c70bf9deb3b2",
       "attempts": 0,
       "media_id": null,
       "permalink": null,
@@ -109,11 +109,11 @@
         "posts/20261224-okei-notice/1.jpg"
       ],
       "caption_file": "posts/20261224-okei-notice/caption.txt",
-      "status": "asked",
+      "status": "approved",
       "batch": "B20261219",
       "no": 6,
-      "approved_at": null,
-      "approval_msg": null,
+      "approved_at": "2026-12-19T12:56:29+09:00",
+      "approval_msg": "1a28c70bf9deb3b2",
       "attempts": 0,
       "media_id": null,
       "permalink": null,
@@ -241,5 +241,7 @@
       "error": null
     }
   ],
-  "processed_messages": []
+  "processed_messages": [
+    "1a28c70bf9deb3b2"
+  ]
 }
