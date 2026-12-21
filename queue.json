@@ -141,6 +141,26 @@
       "error": null
     },
     {
+      "id": "20261229-ginza-yearend",
+      "store": "ginza",
+      "title": "年末のあいさつ",
+      "publish_at": "2026-12-29T11:00:00+09:00",
+      "images": [
+        "posts/20261229-ginza-yearend/1.jpg"
+      ],
+      "caption_file": "posts/20261229-ginza-yearend/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null
+    },
+    {
       "id": "20270101-ginza-newyear",
       "store": "ginza",
       "title": "新年のあいさつ",
