@@ -1072,7 +1072,12 @@
     "part": 1,
     "video_thumb": false,
     "added_at": "2026-12-19T13:25:50+09:00",
-    "used": [],
+    "used": [
+      {
+        "post": "20261229-ginza_sushi-yearend-sushi",
+        "at": "2026-12-29T11:00:00+09:00"
+      }
+    ],
     "skip": false,
     "permalink": "https://www.instagram.com/p/C0BA_DuRJx_/",
     "posted_at": "2023-11-24T04:45:49+0000",

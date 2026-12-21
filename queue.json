@@ -161,6 +161,62 @@
       "error": null
     },
     {
+      "id": "20261229-ginza_sushi-yearend-sushi",
+      "store": "ginza_sushi",
+      "title": "年の締めくくりの鮨",
+      "publish_at": "2026-12-29T11:00:00+09:00",
+      "images": [
+        "posts/20261229-ginza_sushi-yearend-sushi/1.jpg"
+      ],
+      "caption_file": "posts/20261229-ginza_sushi-yearend-sushi/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/ginza_sushi/ig_20231124_17853973044053911_1.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "今年の締めくくりに、鮨を。",
+        "sub": "本年も、ありがとうございました",
+        "en": "Thank you for this year.",
+        "pos": "50% 55%"
+      }
+    },
+    {
+      "id": "20261229-okei-yearend-tuna-nigiri",
+      "store": "okei",
+      "title": "年の終わりのまぐろの一貫",
+      "publish_at": "2026-12-29T11:00:00+09:00",
+      "images": [
+        "posts/20261229-okei-yearend-tuna-nigiri/1.jpg"
+      ],
+      "caption_file": "posts/20261229-okei-yearend-tuna-nigiri/caption.txt",
+      "status": "draft",
+      "batch": null,
+      "no": null,
+      "approved_at": null,
+      "approval_msg": null,
+      "attempts": 0,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "error": null,
+      "photo": "library/okei/ig_20250927_18057521816168759_0.jpg",
+      "made_by": "auto",
+      "render": {
+        "copy": "一年の終わりに、まぐろの一貫。",
+        "sub": "本年も、ありがとうございました",
+        "en": "Thank you for this year.",
+        "pos": "50% 55%"
+      }
+    },
+    {
       "id": "20270101-ginza-newyear",
       "store": "ginza",
       "title": "新年のあいさつ",
