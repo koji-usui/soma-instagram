@@ -9,7 +9,8 @@ owner's OK by email. Tools: `scripts/studio.py` (photos, pictures, drafts) and `
 
 The owner sends new photos from usui@somasuisan.com to the connected Gmail with the subject
 「写真 店名」 (the body may say what the dish is). Search with the Gmail connector:
-`from:usui@somasuisan.com has:attachment subject:写真 newer_than:10d`.
+`from:usui@somasuisan.com has:attachment subject:写真 newer_than:10d`, with includeTrash set to true
+(the owner sometimes tidies emails into the trash; they still count).
 
 Which store: read the subject first, then the body. Match these words only:
 
